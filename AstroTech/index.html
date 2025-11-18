@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AstroTECH</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+<link rel="shortcut icon" href="imgs/favicon.png" type="image/x-icon">
+</head>
+<body>
+
+<section class="container">
+    <header>
+        <h1>AstroTECH</h1>
+        <nav>   
+                <a href="#produtos">Produtos <img src="imgs/produtos.png" alt="Produtos"> </a>
+                <a href="#sobre">Sobre Nós <img src="imgs/contato.png" alt="Sobre Nós"></a>
+                <a href="#contato">Contato <img src="imgs/email.png" alt="Contato"></a>
+                <button id="carrinho1">Carrinho <img src="imgs/carrinho.png" alt="Carrinho"></button>
+        </nav>
+    </header>
+
+    <main>
+      
+<div class="carrinho" id="carrinho">
+    <h2>Seus produtos</h2>
+
+    <div id="itensCarrinho"></div>
+
+    <p id="total">Total: R$ 0,00</p>
+
+    <h3 style="margin-top:10px;">Pagamento</h3>
+
+    <button id="gerarQR">Gerar QR Code</button>
+    <center> <img id="QRCodeImage" style="width:40%; margin-top:10px;"> </center>
+
+    <button id="fecharCarrinho" class="fechar" style="margin-top:auto;">Fechar</button>
+</div>
+
+
+        <h1>Produtos</h1>
+
+        <section class="products" id="produtos">      
+
+            <div class="product">
+                <img src="imgs/nucleo_energia2.png" alt="Produto 1">
+                <h3>Núcleo de Energia</h3>
+                <p>Descrição do Produto 1.</p>
+                <p class="price">R$ 1.900.000,00</p>
+                <button>Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="product">
+                <img src="imgs/chip_kaiju.png" alt="Produto 2">
+                <h3>Chip de Memória</h3>
+                <p>Descrição do Produto 1.</p>
+                <p class="price">R$ 3.500.000,00</p>
+                <button id="produto2">Adicionar ao Carrinho</button>
+            </div>
+            
+            <div class="product">
+                <img src="imgs/chip_combate.png" alt="Produto 3">
+                <h3>Chip de Combate Avançado</h3>
+                <p>Descrição do Produto 1.</p>
+                <p class="price">R$ 3.200.000,00 </p>
+                <button id="produto3">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="product">
+                <img src="imgs/cabos.png" alt="Produto 4">
+                <h3>Cabos de Energia e Fluido</h3>
+                <p>Descrição do Produto 1.</p>
+                <p class="price">R$ 1.000.000,00 </p>
+                <button id="produto4">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="product">
+                <img src="imgs/espada.png" alt="Produto 5">
+                <h3>Raikjin One</h3>
+                <p>Descrição do Produto 1.</p>
+                <p class="price">R$ 2.800.000,00</p>
+                <button id="produto5">Adicionar ao Carrinho</button>
+            </div>
+            
+            <div class="product">
+                <img src="imgs/exemplo.jpg" alt="Produto 6">
+                <h3>Produto 1</h3>
+                <p>Descrição do Produto 1.</p>
+                <p class="price">R$ 99,99</p>
+                <button id="produto6">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="product">
+                <img src="imgs/exemplo.jpg" alt="Produto 7">
+                <h3>Produto 1</h3>
+                <p>Descrição do Produto 1.</p>
+                <p class="price">R$ 99,99</p>
+                <button id="produto7">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="product">
+                <img src="imgs/exemplo.jpg" alt="Produto 8">
+                <h3>Produto 1</h3>
+                <p>Descrição do Produto 1.</p>
+                <p class="price">R$ 99,99</p>
+                <button id="produto8">Adicionar ao Carrinho</button>
+            </div>
+            
+            <div class="product">
+                <img src="imgs/exemplo.jpg" alt="Produto 9">
+                <h3>Produto 1</h3>
+                <p>Descrição do Produto 1.</p>
+                <p class="price">R$ 99,99</p>
+                <button id="produto9">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="product">
+                <img src="imgs/exemplo.jpg" alt="Produto 10">
+                <h3>Produto 1</h3>
+                <p>Descrição do Produto 1.</p>
+                <p class="price">R$ 99,99</p>
+                <button id="produto10">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="product">
+                <img src="imgs/exemplo.jpg" alt="Produto 11">
+                <h3>Produto 1</h3>
+                <p>Descrição do Produto 1.</p>
+                <p class="price">R$ 99,99</p>
+                <button id="produto11">Adicionar ao Carrinho</button>
+            </div>
+            
+            <div class="product">
+                <div class="robô"> <img src="imgs/robozãofrente.png" alt="Produto 12"> </div>    
+                <h3>AstroMECHA</h3>
+                <p>Descrição do Produto 1.</p>
+                <p class="price">R$ 100.000.000,00</p>
+                <button id="produto12">Adicionar ao Carrinho</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <div class="info1" id="sobre">
+         <section class="transkaiju" id="transkaiju">
+            <h2>AstroMECHA</h2>
+                <p>Projetado para combates extremos e inteligência estratégica, o Transkaiju é a fusão perfeita entre engenharia humana e instinto kaiju. Com estrutura modular e peças intercambiáveis, ele pode ser adquirido por partes — ideal para personalização — ou em sua versão completa, pronto para ação.
+                Cada componente foi desenvolvido com foco em durabilidade, performance e estética futurista. Do núcleo cerebral kaiju às placas de armadura reforçada, o Transkaiju representa o ápice da tecnologia híbrida.
+                Escolha sua configuração:
+                <ul>
+                    <li>Peças individuais para montagem personalizada</li>
+                    <li>Kits de upgrade para performance avançada</li>
+                    <li>Versão completa com sistema de combate integrado</li>
+                </ul>
+            </p>
+        </section>
+   </div>
+    <div class="info2">
+        <section class="empresa" id="empresa">
+            <h2>Sobre Nós</h2>
+            <p>Na Transkaiju Store, tecnologia e imaginação se unem para oferecer uma experiência de compra única. Inspirada na fusão entre engenharia humana e inteligência kaiju, nossa loja apresenta produtos com design autoral e interações digitais avançadas. Cada detalhe do site foi desenvolvido para simular um ambiente de compras moderno, funcional e visualmente imersivo — onde o usuário é parte ativa da jornada. Aqui, inovação não é só conceito: é prática aplicada em cada clique. </p>
+        </section>
+        
+    </div>
+        <footer id="contato">
+            <p>&copy; 2025 AstroTECH. Todos os direitos reservados. - contato@transformkaiju.com | (11) 99991-9999</p> 
+        </footer> 
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

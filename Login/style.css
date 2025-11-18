@@ -1,0 +1,59 @@
+/* Resetando alguns estilos padrões */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.funcao {
+    background: linear-gradient(to bottom, #3d004f, #000000);
+    padding: 30px;
+    border-radius: 8px;
+    width: 300px;
+    color: #ffffff;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.user {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.lembre {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.bnt {
+    width: 100%;
+    padding: 10px;
+    background-color: #4e008e; /* Roxo */
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.registro {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #bbb;
+}
